@@ -1,0 +1,7 @@
+subscription-tracker/.prettierignore
+node_modules
+build
+dist
+*.min.js
+*.lock
+*.log
